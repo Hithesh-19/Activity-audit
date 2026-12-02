@@ -24,7 +24,7 @@ Microsoft Azure	Azure Blob Storage
 
 
 <br>
-
+<br>
 
 ### Step 2: Select the S3 Bucket
 1.Click Buckets. 
@@ -38,14 +38,14 @@ Screenshot: S3 bucket overview.
 
 
 <img width="1917" height="917" alt="Screenshot 2026-12-02 085948" src="https://github.com/user-attachments/assets/d749653b-d181-4ea6-9083-1e434510f2db" />
-
-
+<br>
+<br>
 <img width="1917" height="910" alt="Screenshot 2026-12-02 090014" src="https://github.com/user-attachments/assets/ff6898b5-e903-4da7-bbcd-689eac0bdb1e" />
 
 
 
-
-
+<br>
+<br>
 
 ### Step 3: Check Block Public Access
 1.Open the S3 bucket. 
@@ -57,14 +57,14 @@ Record:
 OFF → Potential public-access risk 
 Screenshot: Block Public Access settings.
 
-
+<br>
 
 <img width="1876" height="710" alt="Screenshot 2026-12-02 090130" src="https://github.com/user-attachments/assets/26a88923-2fa6-47ad-94b3-30c174c85eca" />
 
 
 
-
-
+<br>
+<br>
 
 ### Step 4: Check Bucket Versioning
 1.Select the Properties tab. 
@@ -76,13 +76,13 @@ Security purpose
 Versioning helps recover previous versions of objects after accidental deletion or modification.
 
 Screenshot: Bucket Versioning.
-
+<br>
 <img width="1917" height="916" alt="Screenshot 2026-12-02 090310" src="https://github.com/user-attachments/assets/009051ff-d96b-4925-bf09-5930cc68252e" />
 
 
 
-
-
+<br>
+<br>
 
 
 
@@ -98,14 +98,14 @@ Security purpose
 Encryption protects stored data from unauthorized disclosure.
 Screenshot: Default Encryption.
 
-
+<br>
 <img width="1917" height="901" alt="Screenshot 2026-12-02 090359" src="https://github.com/user-attachments/assets/2200d19c-3b03-47a7-848d-de6b0f737c38" />
 
 
 
+<br>
 
-
-
+<br>
 
 
 ### Step 6: Check Bucket Policy
@@ -119,13 +119,13 @@ Note
 A missing bucket policy is not automatically a vulnerability. Access may be controlled through IAM and other AWS security mechanisms.
 Screenshot: Bucket Policy section.
 
-
+<br>
 <img width="1917" height="916" alt="Screenshot 2026-12-02 090513" src="https://github.com/user-attachments/assets/b81ddb94-7bd9-4395-86f8-20c6deccfa34" />
 
+<br>
 
 
-
-
+<br>
 
 
 
@@ -139,14 +139,14 @@ This means:
 Objects are owned by the bucket owner. 
 Access is controlled using policies. 
 Screenshot: Object Ownership.
-
+<br>
 <img width="1917" height="912" alt="Screenshot 2026-12-02 090640" src="https://github.com/user-attachments/assets/428fe26d-7714-4ec8-9d8b-77944dd2b466" />
 
 
+<br>
 
 
-
-
+<br>
 
 
 ### Step 8: Check Server Access Logging
@@ -155,14 +155,14 @@ Screenshot: Object Ownership.
 3.Record whether it is: 
 oEnabled 
 oDisabled 
-
+<br>
 
 <img width="1917" height="912" alt="Screenshot 2026-12-02 090723" src="https://github.com/user-attachments/assets/3a1d3fff-96a8-41df-8625-e30e92432f71" />
 
 
+<br>
 
-
-
+<br>
 
 
 # RESULT
