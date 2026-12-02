@@ -22,6 +22,10 @@ Microsoft Azure	Azure Blob Storage
 3.Search for S3. 
 4.Select Amazon S3. 
 
+
+
+
+
 ### Step 2: Select the S3 Bucket
 1.Click Buckets. 
 2.Select the S3 bucket created in the previous experiment. 
@@ -40,6 +44,9 @@ Screenshot: S3 bucket overview.
 
 
 
+
+
+
 ### Step 3: Check Block Public Access
 1.Open the S3 bucket. 
 2.Select Permissions. 
@@ -55,6 +62,10 @@ Screenshot: Block Public Access settings.
 <img width="1876" height="710" alt="Screenshot 2026-12-02 090130" src="https://github.com/user-attachments/assets/26a88923-2fa6-47ad-94b3-30c174c85eca" />
 
 
+
+
+
+
 ### Step 4: Check Bucket Versioning
 1.Select the Properties tab. 
 2.Locate Bucket Versioning. 
@@ -67,6 +78,10 @@ Versioning helps recover previous versions of objects after accidental deletion 
 Screenshot: Bucket Versioning.
 
 <img width="1917" height="916" alt="Screenshot 2026-12-02 090310" src="https://github.com/user-attachments/assets/009051ff-d96b-4925-bf09-5930cc68252e" />
+
+
+
+
 
 
 
@@ -89,6 +104,10 @@ Screenshot: Default Encryption.
 
 
 
+
+
+
+
 ### Step 6: Check Bucket Policy
 1.Select Permissions. 
 2.Locate Bucket policy. 
@@ -102,6 +121,10 @@ Screenshot: Bucket Policy section.
 
 
 <img width="1917" height="916" alt="Screenshot 2026-12-02 090513" src="https://github.com/user-attachments/assets/b81ddb94-7bd9-4395-86f8-20c6deccfa34" />
+
+
+
+
 
 
 
@@ -122,6 +145,10 @@ Screenshot: Object Ownership.
 
 
 
+
+
+
+
 ### Step 8: Check Server Access Logging
 1.Go to Properties. 
 2.Locate Server access logging. 
@@ -131,6 +158,9 @@ oDisabled
 
 
 <img width="1917" height="912" alt="Screenshot 2026-12-02 090723" src="https://github.com/user-attachments/assets/3a1d3fff-96a8-41df-8625-e30e92432f71" />
+
+
+
 
 
 
